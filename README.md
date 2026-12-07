@@ -1,6 +1,3 @@
 # astar-romenia
 
-EM BUSCA DA PERFEICAO
-WHIPLASH
-
-(filme foda ta)
+eu to terminando prof checa amanha
