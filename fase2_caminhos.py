@@ -16,7 +16,7 @@ def custo_do_caminho(caminho):
     total = 0
     for i in range(len(caminho) - 1):
         total = total + custo_da_estrada(caminho[i], caminho[i + 1])
-        return total
+    return total
 
 # ----- PASSO 4: testar as funções -----
 print('Arad -> Sibiu custa', custo_da_estrada('Arad', 'Sibiu'), 'km')
@@ -48,3 +48,4 @@ mostrar_g_h_f(por_fagaras)
 print()
 print('Valores ao longo do caminho por Pitesti:')
 mostrar_g_h_f(por_pitesti)
+
