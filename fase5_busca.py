@@ -22,8 +22,14 @@ def busca_a_estrela(inicio, objetivo):
         # gera os filhos e coloca na fronteira
         for vizinho, custo_estrada in mapa_romenia[cidade_atual]:
             if vizinho not in explorados:
-            novo_g = g_atual + custo_estrada
-            novo_f = novo_g + heuristica_bucareste[vizinho]
+                novo_g = g_atual + custo_estrada
+                novo_f = novo_g + heuristica_bucareste[vizinho]
             fronteira.append((novo_f, novo_g, vizinho, caminho + [vizinho]))
 
 return None, float('inf')
+
+# ----- PASSO 3: chamar a função e mostrar o resultado -----
+caminho, custo = busca_a_estrela('Arad', 'Bucharest')
+print('Caminho:', ' -> '.join(caminho))
+print('Custo :', custo, 'km')
+print('Passos :', len(caminho) - 1, 'estradas')
