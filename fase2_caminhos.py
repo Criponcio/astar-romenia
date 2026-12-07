@@ -48,4 +48,3 @@ mostrar_g_h_f(por_fagaras)
 print()
 print('Valores ao longo do caminho por Pitesti:')
 mostrar_g_h_f(por_pitesti)
-
